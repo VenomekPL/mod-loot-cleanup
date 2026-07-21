@@ -1,0 +1,12 @@
+#
+# mod-loot-cleanup
+#
+# SQL-only module. Companion core setting (set in worldserver.conf):
+#   Rate.Drop.Item.Poor = 0
+#
+[worldserver]
+
+# LootCleanup.Enable
+#        Description: Documented enable flag (SQL applies when module is installed)
+#        Default: 1
+LootCleanup.Enable = 1
