@@ -12,6 +12,8 @@ AzerothCore module that removes non-quest **grey (poor)** loot and **white vendo
 
 This module does **not** change rare/epic drop rates, quest item drops, or vendor inventories.
 
+Deletes only touch rows where `Reference = 0`. In AzerothCore loot templates, `Reference > 0` means `Item` is a pointer key (often equal to the reference table id), not a dropped item. Those ids can collide with real `item_template` entries (world-boss tables 34002–34008 vs white masks / grey NPC-equip junk). Skipping them keeps Azuregos and the emerald dragons linked to their epic tables.
+
 ## Configuration
 
 See `conf/lootCleanup.conf.dist`:
